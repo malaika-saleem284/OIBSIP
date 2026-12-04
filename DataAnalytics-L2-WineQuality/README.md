@@ -1,8 +1,8 @@
 # Level 2, Task 2: Wine Quality Prediction
 
-**Intern:** Malaika Saleem
-**Track:** Data Analytics
-**Program:** Oasis Infobyte Internship (OIBSIP)
+- **Intern:** Malaika Saleem
+- **Track:** Data Analytics
+- **Program:** Oasis Infobyte Internship (OIBSIP)
 
 ## Objective
 
