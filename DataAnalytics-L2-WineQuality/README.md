@@ -58,7 +58,7 @@ Python, pandas, numpy, matplotlib, seaborn, scikit-learn, Jupyter Notebook
 
 ## Demo and Post
 
-- Demo video: (link will be added)
-- LinkedIn post: (link will be added)
+- Demo video and LinkedIn post: https://lnkd.in/p/dWs5NUZs
+
 
 
