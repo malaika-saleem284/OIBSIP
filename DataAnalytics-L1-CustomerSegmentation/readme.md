@@ -74,7 +74,7 @@ jupyter notebook Malaika_Saleem_L1_Task2.ipynb
 ```
 
 ## 🎥 Demo & Post
-- **LinkedIn Post (with demo video):** [View Post](https://lnkd.in/p/ePVBWsYF)
+- **LinkedIn Post (with demo video):** [View Post](https://lnkd.in/p/deN_SFAJ)
 
 ## 👩‍💻 Author
 **Malaika Saleem**
